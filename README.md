@@ -1,0 +1,1 @@
+# khorshid-edu-manager-2026
